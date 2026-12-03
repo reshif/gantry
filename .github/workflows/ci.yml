@@ -249,7 +249,7 @@ jobs:
           cache-from: type=gha,scope=${{ matrix.name }}
           cache-to: type=gha,mode=max,scope=${{ matrix.name }}
       - name: Vulnerability scan (fails on a fixable high or critical)
-        uses: anchore/scan-action@27805bf3b4e84b4a5c980df22ed233c00390a439 # v7.4.2
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         with:
           grype-version: v0.122.1
           image: gantry-${{ matrix.name }}:scan
@@ -331,7 +331,7 @@ jobs:
           cache-to: type=gha,mode=max,scope=${{ matrix.name }}
           provenance: mode=max
       - name: Vulnerability scan of the pushed digest (fails on a fixable high or critical)
-        uses: anchore/scan-action@27805bf3b4e84b4a5c980df22ed233c00390a439 # v7.4.2
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         with:
           grype-version: v0.122.1
           image: ${{ env.IMAGE }}@${{ steps.push.outputs.digest }}
