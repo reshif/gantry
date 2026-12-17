@@ -18,7 +18,7 @@
   "dependencies": {
     "@gantry/domain": "*",
     "dockerode": "^4.0.9",
-    "fastify": "^5.6.1",
+    "fastify": "^5.12.9",
     "zod": "^4.1.12"
   },
   "devDependencies": {
